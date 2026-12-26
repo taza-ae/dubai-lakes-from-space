@@ -13,7 +13,7 @@ These fixed study windows are not official lake boundaries. Narrow channels, sha
 في منطقة الدراسة بحتّا ظهرت المياه في تسعة أعشار أشهر الرصد على الأقل على ٧٧٫٨٣٪ من المساحة المؤهلة للمقارنة، مقابل ٢٤٫٥٤٪ في منطقة القدرة.
 
 ## Citation
-Taza (https://taza.ae/), “How often can satellites see water at Al Qudra and Hatta?” v1.0.0. Data from EC JRC/Google · Landsat. https://github.com/taza-ae/dubai-lakes-from-space/releases/tag/v1.0.0
+Taza (https://taza.ae/), “How often can satellites see water at Al Qudra and Hatta?” v1.0.0. Data from EC JRC/Google · Landsat. https://doi.org/10.5281/zenodo.25669660
 - [Full study](https://github.com/taza-ae/dubai-lakes-from-space)
 - [Method](https://github.com/taza-ae/dubai-lakes-from-space/blob/main/METHOD.md)
 - [Article and data rights](https://github.com/taza-ae/dubai-lakes-from-space/blob/main/NOTICE.md)

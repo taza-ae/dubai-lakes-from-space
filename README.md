@@ -2,7 +2,7 @@
 
 # How often can satellites see water at Al Qudra and Hatta?
 
-**January 2022 – December 2024** · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669660.svg)](https://doi.org/10.5281/zenodo.25669660) &nbsp; **January 2022 – December 2024** · [Taza Research](https://taza.ae/open-data/)
 
 **[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-lakes-from-space/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-lakes-from-space) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
@@ -127,7 +127,7 @@ Run `python3 build.py --check` from the extracted folder. [METHOD.md](METHOD.md)
 <iframe title="How often can satellites see water at Al Qudra and Hatta?" src="https://taza-ae-dubai-data-desk.static.hf.space/dubai-lakes-from-space/embed.html" width="100%" height="720" loading="lazy" style="border:0"></iframe>
 ```
 
-> Taza (https://taza.ae/), “How often can satellites see water at Al Qudra and Hatta?” v1.0.0. Data from EC JRC/Google · Landsat. https://github.com/taza-ae/dubai-lakes-from-space/releases/tag/v1.0.0
+> Taza (https://taza.ae/), “How often can satellites see water at Al Qudra and Hatta?” v1.0.0. Data from EC JRC/Google · Landsat. https://doi.org/10.5281/zenodo.25669660
 
 [Data and artwork terms](NOTICE.md) · [Software licence](LICENSE) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
 

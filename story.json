@@ -6,7 +6,7 @@
   "author": "Taza",
   "author_url": "https://taza.ae/",
   "source_url": "https://github.com/taza-ae/dubai-lakes-from-space",
-  "credit": "Taza (https://taza.ae/), “How often can satellites see water at Al Qudra and Hatta?” v1.0.0. Data from EC JRC/Google · Landsat. https://github.com/taza-ae/dubai-lakes-from-space/releases/tag/v1.0.0",
+  "credit": "Taza (https://taza.ae/), “How often can satellites see water at Al Qudra and Hatta?” v1.0.0. Data from EC JRC/Google · Landsat. https://doi.org/10.5281/zenodo.25669660",
   "provider": "EC JRC/Google · Landsat",
   "license": "CC BY 4.0",
   "terms": "https://github.com/taza-ae/dubai-lakes-from-space/blob/main/NOTICE.md",
@@ -25,7 +25,7 @@
   "html": "<iframe title=\"How often can satellites see water at Al Qudra and Hatta?\" src=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-lakes-from-space/embed.html\" width=\"100%\" height=\"720\" loading=\"lazy\" style=\"border:0\"></iframe>",
   "inputs": "https://github.com/taza-ae/dubai-lakes-from-space/blob/main/METHOD.md",
   "headline": "At Hatta, 77.83% of the qualifying area showed water in at least nine out of ten observed months. In the Al Qudra window the share was 24.54%.",
-  "doi": null,
+  "doi": "https://doi.org/10.5281/zenodo.25669660",
   "interactive": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-lakes-from-space/explore.html",
   "notebook": "https://github.com/taza-ae/dubai-lakes-from-space/blob/main/study.ipynb",
   "supplementary_tables": [
