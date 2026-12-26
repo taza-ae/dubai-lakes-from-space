@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this study and acknowledge the providers listed in NOTICE.md."
+type: software
+title: "How often can satellites see water at Al Qudra and Hatta?"
+abstract: "At Hatta, 77.83% of the qualifying area showed water in at least nine out of ten observed months. In the Al Qudra window the share was 24.54%. These fixed study windows are not official lake boundaries. Narrow channels, shadows, sediment and missing observations can affect detection. The data cannot establish water depth, volume or drying. Code is MIT. Data reuse terms are described in NOTICE.md."
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+version: "1.0.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/taza-ae/dubai-lakes-from-space"
+url: "https://github.com/taza-ae/dubai-lakes-from-space"
+license: MIT
+keywords: ["Dubai", "data journalism", "Hatta", "Al Qudra", "Landsat", "surface water"]

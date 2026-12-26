@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="688" viewBox="0 0 1040 688" role="img" aria-labelledby="title desc">
+<title id="title">How much water shows up month after month?</title><desc id="desc">Area with at least one water detection and 27 or more observed months, in hectares.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="44.00" y="43" font-size="17" fill="#006d68" text-anchor="start" font-weight="700">DUBAI     /     MONTHLY WATER MAPS     •     2022–2024</text>
+<text x="44.00" y="95" font-size="37" fill="#132f3a" text-anchor="start" font-weight="700">How much water shows up month after month?</text>
+<text x="44.00" y="133" font-size="21" fill="#465e68" text-anchor="start" font-weight="400">Area with at least one water detection and 27 or more observed months, in hectares.</text>
+<rect x="44.00" y="170.00" width="22.00" height="20" fill="#006d68"/>
+<text x="77.00" y="188" font-size="20" fill="#132f3a" text-anchor="start" font-weight="400">Water in ≥90% of observed months</text>
+<rect x="522.00" y="170.00" width="22.00" height="20" fill="#91c2c3"/>
+<text x="555.00" y="188" font-size="20" fill="#132f3a" text-anchor="start" font-weight="400">Water less often</text>
+<text x="44.00" y="249" font-size="27" fill="#132f3a" text-anchor="start" font-weight="700">Al Qudra</text>
+<text x="993.00" y="249" font-size="22" fill="#006d68" text-anchor="end" font-weight="700">24.54% meet the 90% test</text>
+<rect x="44.00" y="267.00" width="853.20" height="48" fill="#91c2c3"/>
+<rect x="44.00" y="267.00" width="209.38" height="48" fill="#006d68"/>
+<text x="56.00" y="299" font-size="21" fill="white" text-anchor="start" font-weight="700">13.09 ha</text>
+<text x="907.20" y="299" font-size="20" fill="#132f3a" text-anchor="start" font-weight="700">53.325 ha</text>
+<text x="44.00" y="406" font-size="27" fill="#132f3a" text-anchor="start" font-weight="700">Hatta</text>
+<text x="993.00" y="406" font-size="22" fill="#006d68" text-anchor="end" font-weight="700">77.83% meet the 90% test</text>
+<rect x="44.00" y="424.00" width="474.96" height="48" fill="#91c2c3"/>
+<rect x="44.00" y="424.00" width="369.66" height="48" fill="#006d68"/>
+<text x="56.00" y="456" font-size="21" fill="white" text-anchor="start" font-weight="700">23.10 ha</text>
+<text x="528.96" y="456" font-size="20" fill="#132f3a" text-anchor="start" font-weight="700">29.685 ha</text>
+<text x="44.00" y="546" font-size="21" fill="#132f3a" text-anchor="start" font-weight="400">Hatta has the smaller total footprint but about 10 more hectares above the 90% cutoff.</text>
+<text x="44.00" y="593" font-size="19" fill="#465e68" text-anchor="start" font-weight="400">Fixed study windows. A switch in the satellite classification can have several causes.</text>
+<rect x="44.00" y="631.00" width="952.00" height="1" fill="#cbd8d8"/>
+<text x="44.00" y="663" font-size="17" fill="#465e68" text-anchor="start" font-weight="400">Source: EC JRC/Google · Global Surface Water v1.5 · Landsat</text>
+<text x="996.00" y="663" font-size="19" fill="#006d68" text-anchor="end" font-weight="700">Taza · taza.ae</text>
+</g></svg>

@@ -1,0 +1,24 @@
+# How often can satellites see water at Al Qudra and Hatta?
+
+> At Hatta, 77.83% of the qualifying area showed water in at least nine out of ten observed months. In the Al Qudra window the share was 24.54%.
+
+January 2022 – December 2024
+
+The Al Qudra window had 53.325 hectares with at least one water detection over three years. Only 13.09 hectares met the 90% test.
+
+Use 36 monthly JRC water maps. Keep pixels with water at least once and at least 27 valid months. Weight by area and count water classifications as a fraction of observed months.
+
+These fixed study windows are not official lake boundaries. Narrow channels, shadows, sediment and missing observations can affect detection. The data cannot establish water depth, volume or drying.
+
+في منطقة الدراسة بحتّا ظهرت المياه في تسعة أعشار أشهر الرصد على الأقل على ٧٧٫٨٣٪ من المساحة المؤهلة للمقارنة، مقابل ٢٤٫٥٤٪ في منطقة القدرة.
+
+## Citation
+Taza (https://taza.ae/), “How often can satellites see water at Al Qudra and Hatta?” v1.0.0. Data from EC JRC/Google · Landsat. https://github.com/taza-ae/dubai-lakes-from-space/releases/tag/v1.0.0
+- [Full study](https://github.com/taza-ae/dubai-lakes-from-space)
+- [Method](https://github.com/taza-ae/dubai-lakes-from-space/blob/main/METHOD.md)
+- [Article and data rights](https://github.com/taza-ae/dubai-lakes-from-space/blob/main/NOTICE.md)
+- [Interactive](https://taza-ae-dubai-data-desk.static.hf.space/dubai-lakes-from-space/explore.html)
+- [CSV](https://taza-ae-dubai-data-desk.static.hf.space/dubai-lakes-from-space/data.csv)
+- [JSON](https://taza-ae-dubai-data-desk.static.hf.space/dubai-lakes-from-space/records.json)
+- [Schema](https://taza-ae-dubai-data-desk.static.hf.space/dubai-lakes-from-space/datapackage.json)
+- [All tables](https://huggingface.co/datasets/taza-ae/dubai-lakes-from-space)

@@ -1,0 +1,31 @@
+{
+  "title": "How often can satellites see water at Al Qudra and Hatta?",
+  "description": "<p><strong>At Hatta, 77.83% of the qualifying area showed water in at least nine out of ten observed months. In the Al Qudra window the share was 24.54%.</strong></p><p>The Al Qudra window had 53.325 hectares with at least one water detection over three years. Only 13.09 hectares met the 90% test.</p><p>January 2022 – December 2024. Use 36 monthly JRC water maps. Keep pixels with water at least once and at least 27 valid months. Weight by area and count water classifications as a fraction of observed months.</p><p>These fixed study windows are not official lake boundaries. Narrow channels, shadows, sediment and missing observations can affect detection. The data cannot establish water depth, volume or drying.</p><p>216 rows, 1 supporting table, CSV, JSON, Parquet, editable vector charts and a Python notebook. Run build.py --check to test the calculations.</p><p><a href=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-lakes-from-space/explore.html\">Explore the results</a> · <a href=\"https://huggingface.co/datasets/taza-ae/dubai-lakes-from-space\">Browse the tables</a> · <a href=\"https://github.com/taza-ae/dubai-lakes-from-space\">Research and sources</a></p><p>في منطقة الدراسة بحتّا ظهرت المياه في تسعة أعشار أشهر الرصد على الأقل على ٧٧٫٨٣٪ من المساحة المؤهلة للمقارنة، مقابل ٢٤٫٥٤٪ في منطقة القدرة.</p><p>By <a href=\"https://taza.ae/\">Taza</a>. Source data from EC JRC/Google · Landsat. MIT for code, CC BY 4.0 for derived tables. See <a href=\"https://github.com/taza-ae/dubai-lakes-from-space/blob/main/NOTICE.md\">reuse terms</a>.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "keywords": [
+    "Dubai",
+    "data journalism",
+    "Hatta",
+    "Al Qudra",
+    "Landsat",
+    "surface water"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-lakes-from-space",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-lakes-from-space/explore.html",
+      "relation": "isSupplementedBy"
+    }
+  ]
+}

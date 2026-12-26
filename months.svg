@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="688" viewBox="0 0 1040 688" role="img" aria-labelledby="title desc">
+<title id="title">How much of each footprint looked like water?</title><desc id="desc">Monthly share of the area ever classified as water. Dots mark observations, in percent.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="44.00" y="43" font-size="17" fill="#006d68" text-anchor="start" font-weight="700">DUBAI     /     MONTHLY WATER MAPS     •     2022–2024</text>
+<text x="44.00" y="95" font-size="37" fill="#132f3a" text-anchor="start" font-weight="700">How much of each footprint looked like water?</text>
+<text x="44.00" y="133" font-size="21" fill="#465e68" text-anchor="start" font-weight="400">Monthly share of the area ever classified as water. Dots mark observations, in percent.</text>
+<circle cx="51.00" cy="180.00" r="7" fill="#bb461e"/>
+<text x="70.00" y="187" font-size="21" fill="#bb461e" text-anchor="start" font-weight="700">Al Qudra</text>
+<circle cx="285.00" cy="180.00" r="7" fill="#006d68"/>
+<text x="304.00" y="187" font-size="21" fill="#006d68" text-anchor="start" font-weight="700">Hatta</text>
+<rect x="106.00" y="550.00" width="890.00" height="1" fill="#cbd8d8"/>
+<text x="88.00" y="556" font-size="18" fill="#465e68" text-anchor="end" font-weight="400">0%</text>
+<rect x="106.00" y="468.75" width="890.00" height="1" fill="#cbd8d8"/>
+<text x="88.00" y="475" font-size="18" fill="#465e68" text-anchor="end" font-weight="400">25%</text>
+<rect x="106.00" y="387.50" width="890.00" height="1" fill="#cbd8d8"/>
+<text x="88.00" y="394" font-size="18" fill="#465e68" text-anchor="end" font-weight="400">50%</text>
+<rect x="106.00" y="306.25" width="890.00" height="1" fill="#cbd8d8"/>
+<text x="88.00" y="312" font-size="18" fill="#465e68" text-anchor="end" font-weight="400">75%</text>
+<rect x="106.00" y="225.00" width="890.00" height="1" fill="#cbd8d8"/>
+<text x="88.00" y="231" font-size="18" fill="#465e68" text-anchor="end" font-weight="400">100%</text>
+<text x="120.00" y="584" font-size="21" fill="#132f3a" text-anchor="start" font-weight="700">2022</text>
+<text x="267.00" y="584" font-size="18" fill="#465e68" text-anchor="start" font-weight="400">Jul</text>
+<rect x="120.00" y="225.00" width="1.00" height="325" fill="#cbd8d8"/>
+<text x="414.00" y="584" font-size="21" fill="#132f3a" text-anchor="start" font-weight="700">2023</text>
+<text x="561.00" y="584" font-size="18" fill="#465e68" text-anchor="start" font-weight="400">Jul</text>
+<rect x="414.00" y="225.00" width="1.00" height="325" fill="#cbd8d8"/>
+<text x="708.00" y="584" font-size="21" fill="#132f3a" text-anchor="start" font-weight="700">2024</text>
+<text x="855.00" y="584" font-size="18" fill="#465e68" text-anchor="start" font-weight="400">Jul</text>
+<rect x="708.00" y="225.00" width="1.00" height="325" fill="#cbd8d8"/>
+<polyline points="120.00,278.66 144.50,280.96 169.00,286.33 193.50,288.63 218.00,284.02 242.50,297.83 267.00,287.07 291.50,282.49 316.00,278.66 340.50,277.88 365.00,277.13 389.50,275.60 414.00,254.90 438.50,258.74 463.00,261.79 487.50,257.95 512.00,267.15 536.50,262.57 561.00,264.85 585.50,266.40 610.00,261.79 634.50,261.01 659.00,256.43 683.50,252.59 708.00,244.18 732.50,239.56 757.00,240.34 781.50,228.06 806.00,231.14 830.50,244.18 855.00,244.92 879.50,274.82 904.00,288.63 928.50,321.59 953.00,310.09 977.50,231.89" fill="none" stroke="#006d68" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="120.00" cy="278.66" r="5" fill="#006d68"/>
+<circle cx="144.50" cy="280.96" r="5" fill="#006d68"/>
+<circle cx="169.00" cy="286.33" r="5" fill="#006d68"/>
+<circle cx="193.50" cy="288.63" r="5" fill="#006d68"/>
+<circle cx="218.00" cy="284.02" r="5" fill="#006d68"/>
+<circle cx="242.50" cy="297.83" r="5" fill="#006d68"/>
+<circle cx="267.00" cy="287.07" r="5" fill="#006d68"/>
+<circle cx="291.50" cy="282.49" r="5" fill="#006d68"/>
+<circle cx="316.00" cy="278.66" r="5" fill="#006d68"/>
+<circle cx="340.50" cy="277.88" r="5" fill="#006d68"/>
+<circle cx="365.00" cy="277.13" r="5" fill="#006d68"/>
+<circle cx="389.50" cy="275.60" r="5" fill="#006d68"/>
+<circle cx="414.00" cy="254.90" r="5" fill="#006d68"/>
+<circle cx="438.50" cy="258.74" r="5" fill="#006d68"/>
+<circle cx="463.00" cy="261.79" r="5" fill="#006d68"/>
+<circle cx="487.50" cy="257.95" r="5" fill="#006d68"/>
+<circle cx="512.00" cy="267.15" r="5" fill="#006d68"/>
+<circle cx="536.50" cy="262.57" r="5" fill="#006d68"/>
+<circle cx="561.00" cy="264.85" r="5" fill="#006d68"/>
+<circle cx="585.50" cy="266.40" r="5" fill="#006d68"/>
+<circle cx="610.00" cy="261.79" r="5" fill="#006d68"/>
+<circle cx="634.50" cy="261.01" r="5" fill="#006d68"/>
+<circle cx="659.00" cy="256.43" r="5" fill="#006d68"/>
+<circle cx="683.50" cy="252.59" r="5" fill="#006d68"/>
+<circle cx="708.00" cy="244.18" r="5" fill="#006d68"/>
+<circle cx="732.50" cy="239.56" r="5" fill="#006d68"/>
+<circle cx="757.00" cy="240.34" r="5" fill="#006d68"/>
+<circle cx="781.50" cy="228.06" r="5" fill="#006d68"/>
+<circle cx="806.00" cy="231.14" r="5" fill="#006d68"/>
+<circle cx="830.50" cy="244.18" r="5" fill="#006d68"/>
+<circle cx="855.00" cy="244.92" r="5" fill="#006d68"/>
+<circle cx="879.50" cy="274.82" r="5" fill="#006d68"/>
+<circle cx="904.00" cy="288.63" r="5" fill="#006d68"/>
+<circle cx="928.50" cy="321.59" r="5" fill="#006d68"/>
+<circle cx="953.00" cy="310.09" r="5" fill="#006d68"/>
+<circle cx="977.50" cy="231.89" r="5" fill="#006d68"/>
+<polyline points="120.00,291.11 144.50,266.80 169.00,289.41 193.50,353.38 218.00,485.16 242.50,515.03 267.00,420.33 291.50,388.77 316.00,318.40 340.50,312.00 365.00,300.92 389.50,272.35 414.00,349.96 438.50,284.28 463.00,277.45 487.50,290.26 512.00,353.38 536.50,383.66 561.00,505.64 585.50,388.77 610.00,373.43 634.50,302.61 659.00,286.00 683.50,271.47 708.00,255.29 732.50,243.75 757.00,277.88 781.50,275.34 806.00,319.25 830.50,435.70 855.00,426.31 879.50,389.64 904.00,396.89 928.50,282.59 953.00,278.75 977.50,280.02" fill="none" stroke="#bb461e" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="120.00" cy="291.11" r="5" fill="#bb461e"/>
+<circle cx="120.00" cy="291.11" r="8" fill="#bb461e"/>
+<circle cx="120.00" cy="291.11" r="5" fill="white"/>
+<circle cx="144.50" cy="266.80" r="5" fill="#bb461e"/>
+<circle cx="169.00" cy="289.41" r="5" fill="#bb461e"/>
+<circle cx="193.50" cy="353.38" r="5" fill="#bb461e"/>
+<circle cx="218.00" cy="485.16" r="5" fill="#bb461e"/>
+<circle cx="242.50" cy="515.03" r="5" fill="#bb461e"/>
+<circle cx="267.00" cy="420.33" r="5" fill="#bb461e"/>
+<circle cx="291.50" cy="388.77" r="5" fill="#bb461e"/>
+<circle cx="316.00" cy="318.40" r="5" fill="#bb461e"/>
+<circle cx="340.50" cy="312.00" r="5" fill="#bb461e"/>
+<circle cx="365.00" cy="300.92" r="5" fill="#bb461e"/>
+<circle cx="389.50" cy="272.35" r="5" fill="#bb461e"/>
+<circle cx="414.00" cy="349.96" r="5" fill="#bb461e"/>
+<circle cx="414.00" cy="349.96" r="8" fill="#bb461e"/>
+<circle cx="414.00" cy="349.96" r="5" fill="white"/>
+<circle cx="438.50" cy="284.28" r="5" fill="#bb461e"/>
+<circle cx="463.00" cy="277.45" r="5" fill="#bb461e"/>
+<circle cx="487.50" cy="290.26" r="5" fill="#bb461e"/>
+<circle cx="512.00" cy="353.38" r="5" fill="#bb461e"/>
+<circle cx="536.50" cy="383.66" r="5" fill="#bb461e"/>
+<circle cx="561.00" cy="505.64" r="5" fill="#bb461e"/>
+<circle cx="585.50" cy="388.77" r="5" fill="#bb461e"/>
+<circle cx="610.00" cy="373.43" r="5" fill="#bb461e"/>
+<circle cx="634.50" cy="302.61" r="5" fill="#bb461e"/>
+<circle cx="659.00" cy="286.00" r="5" fill="#bb461e"/>
+<circle cx="683.50" cy="271.47" r="5" fill="#bb461e"/>
+<circle cx="708.00" cy="255.29" r="5" fill="#bb461e"/>
+<circle cx="732.50" cy="243.75" r="5" fill="#bb461e"/>
+<circle cx="757.00" cy="277.88" r="5" fill="#bb461e"/>
+<circle cx="781.50" cy="275.34" r="5" fill="#bb461e"/>
+<circle cx="806.00" cy="319.25" r="5" fill="#bb461e"/>
+<circle cx="830.50" cy="435.70" r="5" fill="#bb461e"/>
+<circle cx="855.00" cy="426.31" r="5" fill="#bb461e"/>
+<circle cx="879.50" cy="389.64" r="5" fill="#bb461e"/>
+<circle cx="904.00" cy="396.89" r="5" fill="#bb461e"/>
+<circle cx="928.50" cy="282.59" r="5" fill="#bb461e"/>
+<circle cx="953.00" cy="278.75" r="5" fill="#bb461e"/>
+<circle cx="977.50" cy="280.02" r="5" fill="#bb461e"/>
+<text x="44.00" y="614" font-size="18" fill="#465e68" text-anchor="start" font-weight="400">Open circles mark months with less than 90% coverage. Unknown pixels stay in the denominator.</text>
+<rect x="44.00" y="631.00" width="952.00" height="1" fill="#cbd8d8"/>
+<text x="44.00" y="663" font-size="17" fill="#465e68" text-anchor="start" font-weight="400">Source: EC JRC/Google · Global Surface Water v1.5 · Landsat</text>
+<text x="996.00" y="663" font-size="19" fill="#006d68" text-anchor="end" font-weight="700">Taza · taza.ae</text>
+</g></svg>

@@ -1,0 +1,37 @@
+[
+  {
+    "name": "data",
+    "path": "data.csv",
+    "rows": 216,
+    "fields": [
+      "site",
+      "month",
+      "footprint_ha",
+      "water_ha",
+      "unknown_ha",
+      "observed_pct",
+      "water_pct",
+      "upper_pct",
+      "water_of_seen_pct"
+    ]
+  },
+  {
+    "name": "persistence",
+    "path": "persistence.csv",
+    "rows": 96,
+    "fields": [
+      "site",
+      "period",
+      "coverage_min_pct",
+      "qualifying_ha",
+      "water_50_ha",
+      "share_50_pct",
+      "water_75_ha",
+      "share_75_pct",
+      "water_90_ha",
+      "share_90_pct",
+      "water_100_ha",
+      "share_100_pct"
+    ]
+  }
+]

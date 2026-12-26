@@ -1,0 +1,82 @@
+{
+  "name": "dubai-lakes-from-space",
+  "title": "How often can satellites see water at Al Qudra and Hatta?",
+  "description": "At Hatta, 77.83% of the qualifying area showed water in at least nine out of ten observed months. In the Al Qudra window the share was 24.54%. These fixed study windows are not official lake boundaries. Narrow channels, shadows, sediment and missing observations can affect detection. The data cannot establish water depth, volume or drying.",
+  "homepage": "https://github.com/taza-ae/dubai-lakes-from-space",
+  "version": "1.0.0",
+  "contributors": [
+    {
+      "title": "Taza",
+      "role": "author",
+      "path": "https://taza.ae/"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "CC BY 4.0",
+      "path": "https://github.com/taza-ae/dubai-lakes-from-space/blob/main/NOTICE.md"
+    }
+  ],
+  "resources": [
+    {
+      "name": "data",
+      "path": "data.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "site",
+            "type": "string",
+            "description": "Study window label"
+          },
+          {
+            "name": "month",
+            "type": "string",
+            "description": "Calendar month YYYY-MM"
+          },
+          {
+            "name": "footprint_ha",
+            "type": "number",
+            "description": "Area ever classified as water in 36 months, ha"
+          },
+          {
+            "name": "water_ha",
+            "type": "number",
+            "description": "Area classified as water that month, ha"
+          },
+          {
+            "name": "unknown_ha",
+            "type": "number",
+            "description": "Footprint area without observations that month, ha"
+          },
+          {
+            "name": "observed_pct",
+            "type": "number",
+            "description": "Observed share of footprint, %"
+          },
+          {
+            "name": "water_pct",
+            "type": "number",
+            "description": "Water share of footprint, %"
+          },
+          {
+            "name": "upper_pct",
+            "type": "number",
+            "description": "Water plus unknown share of footprint, %"
+          },
+          {
+            "name": "water_of_seen_pct",
+            "type": "number",
+            "description": "Water share of observed footprint, %"
+          }
+        ]
+      }
+    },
+    {
+      "name": "persistence",
+      "path": "persistence.csv",
+      "format": "csv"
+    }
+  ]
+}
