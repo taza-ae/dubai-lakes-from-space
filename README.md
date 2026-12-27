@@ -1,8 +1,8 @@
-<p align="center"><a href="https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-lakes-from-space&utm_content=cover"><img src="cover.jpg" alt="At Hatta, 77.83% of the qualifying area showed water in at least nine out of ten observed months. In the Al Qudra window the share was 24.54%." width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/research/studies/dubai-lakes-from-space/?utm_source=github&utm_medium=referral&utm_campaign=dubai-lakes-from-space&utm_content=cover"><img src="cover.jpg" alt="At Hatta, 77.83% of the qualifying area showed water in at least nine out of ten observed months. In the Al Qudra window the share was 24.54%." width="100%"></a></p>
 
 # How often can satellites see water at Al Qudra and Hatta?
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669660.svg)](https://doi.org/10.5281/zenodo.25669660) &nbsp; **January 2022 – December 2024** · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669660.svg)](https://doi.org/10.5281/zenodo.25669660) &nbsp; **January 2022 – December 2024** · [Read the study on Taza](https://taza.ae/research/studies/dubai-lakes-from-space/) · [Research library](https://taza.ae/research/studies/)
 
 **[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-lakes-from-space/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-lakes-from-space) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
