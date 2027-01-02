@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669660.svg)](https://doi.org/10.5281/zenodo.25669660) &nbsp; **January 2022 – December 2024** · [Read the study on Taza](https://taza.ae/research/studies/dubai-lakes-from-space/) · [Research library](https://taza.ae/research/studies/)
 
-**[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-lakes-from-space/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-lakes-from-space) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
+**[Try the interactive comparison](https://taza.ae/research/desk/dubai-lakes-from-space/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-lakes-from-space) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
 **The Al Qudra study area had more mapped water than Hatta over three years. Hatta had almost twice as much that kept showing up.** In the Al Qudra window, satellites picked up water at least once across 53.325 hectares. Only 13.09 hectares showed water in at least nine out of ten observed months. In the smaller Hatta footprint, 23.10 hectares passed that test.
 
@@ -124,10 +124,11 @@ Run `python3 build.py --check` from the extracted folder. [METHOD.md](METHOD.md)
 [Download the story metadata](story.json) for the key result, scope, limitations and attribution. Use the following HTML to publish a chart with a credit and a link to the interactive version.
 
 ```html
-<iframe title="How often can satellites see water at Al Qudra and Hatta?" src="https://taza-ae-dubai-data-desk.static.hf.space/dubai-lakes-from-space/embed.html" width="100%" height="720" loading="lazy" style="border:0"></iframe>
+<iframe title="How often can satellites see water at Al Qudra and Hatta?" src="https://taza.ae/research/desk/dubai-lakes-from-space/embed.html" width="100%" height="720" loading="lazy" referrerpolicy="no-referrer" style="border:0"></iframe>
+<p>Source · <a href="https://taza.ae/research/studies/dubai-lakes-from-space/">Taza Research (taza.ae)</a> · How often can satellites see water at Al Qudra and Hatta?<br>Data from EC JRC/Google · Landsat.</p>
 ```
 
-> Taza (https://taza.ae/), “How often can satellites see water at Al Qudra and Hatta?” v1.0.0. Data from EC JRC/Google · Landsat. https://doi.org/10.5281/zenodo.25669660
+> [Taza Research (taza.ae)](https://taza.ae/research/studies/dubai-lakes-from-space/), “How often can satellites see water at Al Qudra and Hatta?” v1.0.0. Data from EC JRC/Google · Landsat. https://doi.org/10.5281/zenodo.25669660
 
 [Data and artwork terms](NOTICE.md) · [Software licence](LICENSE) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
 
